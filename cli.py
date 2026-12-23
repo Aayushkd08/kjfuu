@@ -1,5 +1,5 @@
 # Console version, same behaviour as the Colab notebook.  Run: python cli.py
-from detector import check_email, spam_counts, normal_counts
+from model import check_email, spam_counts, normal_counts
 
 # 5. Ask the user to type or paste an email
 user_email = input("Enter or paste the email text: ").strip()

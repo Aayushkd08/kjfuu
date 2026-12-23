@@ -1,8 +1,8 @@
 """Streamlit website. Run: streamlit run app.py"""
 import streamlit as st
 
-from detector import check_email, spam_counts, normal_counts
-from ui.components import load_css, verdict, word_table
+from model import check_email, spam_counts, normal_counts
+from components import load_css, verdict, word_table
 
 SAMPLES = {
     "Try a spam email": "Urgent! Your bank account is suspended. Click the link to verify your password now.",

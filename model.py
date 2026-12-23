@@ -1,5 +1,5 @@
 # Simple Email Spam Detector (Naive Bayes - Pure Python)
-from .data import spam_emails, normal_emails, ignore_words
+from data import spam_emails, normal_emails, ignore_words
 
 
 # 2. Clean text (lowercase, remove symbols, skip filler words)
